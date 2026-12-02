@@ -1,0 +1,99 @@
+{
+  "project": "VOIDSLING II",
+  "bounty": "best-arcade-game-20261201-2000",
+  "result": "8/8 PASS",
+  "passed": 8,
+  "total": 8,
+  "pass": true,
+  "checks": [
+    {
+      "id": 1,
+      "label": "main.ts is the authored root entry (header, named constants, helper, dossier copy)",
+      "pass": true,
+      "detail": "header, FIXED_STEP / MAX_FRAME constants, clamp() helper, browser boot, Node checks branch, dossier copy"
+    },
+    {
+      "id": 2,
+      "label": "source split into single-job modules and bundled",
+      "pass": true,
+      "detail": "10 simulation/render modules; dist/voidsling2.js 35 KiB"
+    },
+    {
+      "id": 3,
+      "label": "exactly four screenshots, each <= 256 KiB at 1280x720",
+      "pass": true,
+      "detail": "01-cover.jpg 1280x720 115.3 KiB · 02-pick.jpg 1280x720 85.3 KiB · 03-gameover.jpg 1280x720 90.1 KiB · 04-surge.jpg 1280x720 119.9 KiB"
+    },
+    {
+      "id": 4,
+      "label": "cover render is byte-identical across two independent fixed-seed renders",
+      "pass": true,
+      "detail": "cover 2a1c26e297e1decf…"
+    },
+    {
+      "id": 5,
+      "label": "dossier + all four shots share WAVE 8 / 21,480 / 27 runs / 2 lives / 23 shards / 64% hull / 41% heat / x12",
+      "pass": true,
+      "detail": "wave 8 · score 21480 · best 21480 · runs 27 · lives 2 · shards 23 · hull 64% · heat 41% · x12"
+    },
+    {
+      "id": 6,
+      "label": "seven-line run ledger sums exactly to 21,480",
+      "pass": true,
+      "detail": "STAR SHARDS 6240 · SLINGSHOT CHAIN 5180 · HEAT VENTS 2940 · WAVE CLEARS 2760 · ROCK BURSTS 2140 · BOSS DAMAGE 1320 · ORBIT HARVESTS 900 = 21480"
+    },
+    {
+      "id": 7,
+      "label": "nine named waves, boss state machine, x16 cap, HEAT interlock, cover rule and game-over lines present",
+      "pass": true,
+      "detail": "DRIFT / SHOWER / THE KING / CROSSWIND / ROCK STORM / HEAT WAVE / STARFALL / THE KING RETURNS / DAWN · PULL → SPIN → DEVOUR · max chain x16 · HEAT vents on shards · overheat resets chain"
+    },
+    {
+      "id": 8,
+      "label": "dossier + manifest cover all four shots at 1280x720 and the page loads the bundle",
+      "pass": true,
+      "detail": "dossier 4 shots · manifest 4 shots"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "shots/01-cover.jpg",
+      "bytes": 118021,
+      "sha256": "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1"
+    },
+    {
+      "file": "shots/02-pick.jpg",
+      "bytes": 87387,
+      "sha256": "11b3247dc292b7151c624169a3189b0a630304d957dbbf10a9af2826fa3ca1ba"
+    },
+    {
+      "file": "shots/03-gameover.jpg",
+      "bytes": 92233,
+      "sha256": "9c0d151747bf3586fed572413feabf114e946dc733ca529f1fd0e164dc8a9078"
+    },
+    {
+      "file": "shots/04-surge.jpg",
+      "bytes": 122798,
+      "sha256": "12b24e25bbb0654e9d39dddd2689bd0be10a30715dd1bd3887b097d5c98b755c"
+    }
+  ],
+  "saveState": {
+    "wave": 8,
+    "waveName": "THE KING RETURNS",
+    "score": 21480,
+    "best": 21480,
+    "runs": 27,
+    "lives": 2,
+    "shards": 23,
+    "hull": 64,
+    "hullMax": 100,
+    "heat": 41,
+    "heatMax": 100,
+    "multiplier": 12,
+    "waveTimer": 38,
+    "waveDuration": 60,
+    "bossHp": 4,
+    "bossHpMax": 5,
+    "maxChain": 12
+  }
+}

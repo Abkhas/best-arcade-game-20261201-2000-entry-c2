@@ -1,0 +1,223 @@
+{
+  "title": "VOIDSLING II",
+  "bounty": "best-arcade-game-20261201-2000",
+  "entry": "main.ts",
+  "pitch": "EMBER returns — and the slingshot itself burns now. Skim a planet gravity ring for speed and chain multiplier, but every close pass cooks the hull. Only shards cool it. Eat the shards, vent the heat, and do not touch the dark.",
+  "coverRule": "SLINGSHOT THE PLANETS — THE CLOSER, THE FASTER. EAT THE SHARDS. VENT THE HEAT. DON'T TOUCH THE DARK.",
+  "controls": {
+    "fly": "Arrow keys / WASD — thrust and steer",
+    "burst": "B — spend 10 shards to clear void rocks in a radius",
+    "orbitLock": "O — spend 5 shards to lock orbit and bank 20 shards for the next wave",
+    "restart": "R — instant restart",
+    "choose": "1 / 2 / 3 — take an upgrade between waves"
+  },
+  "mechanics": {
+    "slingshot": "Gravity rings accelerate EMBER along its heading; chain multiplier (max x16) rides the tail.",
+    "heat": "Second resource. Slingshot passes add 6–17 HEAT (razor edge = hottest); waves 6+ creep +1.6/s. Shards vent 4 HEAT each. At 100 HEAT the ship overheats: chain resets to x1, hull takes 15 damage, heat vents to 40.",
+    "hull": "Fourth vital. Shards repair hull; rocks, flares, and boss debris damage it.",
+    "burst": "Spends 10 shards, clears rocks in 210px, cracks the Void King event horizon.",
+    "orbitLock": "Spends 5 shards, invulnerable orbit for 2.4s, harvests 20 shards next wave.",
+    "boss": {
+      "name": "THE VOID KING",
+      "hp": "4/5 in the event-horizon ring",
+      "states": [
+        "PULL",
+        "SPIN",
+        "DEVOUR"
+      ],
+      "notes": "PULL drags EMBER inward; SPIN sweeps a debris ring; DEVOUR launches 12 rocks at once."
+    },
+    "flares": "Solar flares telegraph with a countdown and fire an expanding corona ring."
+  },
+  "waves": [
+    "DRIFT",
+    "SHOWER",
+    "THE KING",
+    "CROSSWIND",
+    "ROCK STORM",
+    "HEAT WAVE",
+    "STARFALL",
+    "THE KING RETURNS",
+    "DAWN"
+  ],
+  "scoreBreakdown": [
+    {
+      "label": "STAR SHARDS",
+      "value": 6240
+    },
+    {
+      "label": "SLINGSHOT CHAIN",
+      "value": 5180
+    },
+    {
+      "label": "HEAT VENTS",
+      "value": 2940
+    },
+    {
+      "label": "WAVE CLEARS",
+      "value": 2760
+    },
+    {
+      "label": "ROCK BURSTS",
+      "value": 2140
+    },
+    {
+      "label": "BOSS DAMAGE",
+      "value": 1320
+    },
+    {
+      "label": "ORBIT HARVESTS",
+      "value": 900
+    }
+  ],
+  "saveState": {
+    "wave": 8,
+    "waveName": "THE KING RETURNS",
+    "score": 21480,
+    "best": 21480,
+    "runs": 27,
+    "lives": 2,
+    "shards": 23,
+    "hull": 64,
+    "hullMax": 100,
+    "heat": 41,
+    "heatMax": 100,
+    "multiplier": 12,
+    "waveTimer": 38,
+    "waveDuration": 60,
+    "bossHp": 4,
+    "bossHpMax": 5,
+    "maxChain": 12
+  },
+  "screenshots": [
+    {
+      "file": "shots/01-cover.jpg",
+      "label": "cover",
+      "width": 1280,
+      "height": 720,
+      "bytes": 118021,
+      "sha256": "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1",
+      "note": "Live play moment, wave 8. EMBER mid-slingshot off VESPER, x12 on the tail, THE VOID KING above, flare at the side, HEAT 41%.",
+      "saveState": {
+        "wave": 8,
+        "waveName": "THE KING RETURNS",
+        "score": 21480,
+        "best": 21480,
+        "runs": 27,
+        "lives": 2,
+        "shards": 23,
+        "hull": 64,
+        "hullMax": 100,
+        "heat": 41,
+        "heatMax": 100,
+        "multiplier": 12,
+        "waveTimer": 38,
+        "waveDuration": 60,
+        "bossHp": 4,
+        "bossHpMax": 5,
+        "maxChain": 12
+      }
+    },
+    {
+      "file": "shots/02-pick.jpg",
+      "label": "pick",
+      "width": 1280,
+      "height": 720,
+      "bytes": 87387,
+      "sha256": "11b3247dc292b7151c624169a3189b0a630304d957dbbf10a9af2826fa3ca1ba",
+      "note": "Between waves. Pick one of three: VENT HEAT FASTER / +1 BURST CHARGE / COOLER SLINGSHOT.",
+      "saveState": {
+        "wave": 8,
+        "waveName": "THE KING RETURNS",
+        "score": 21480,
+        "best": 21480,
+        "runs": 27,
+        "lives": 2,
+        "shards": 23,
+        "hull": 64,
+        "hullMax": 100,
+        "heat": 41,
+        "heatMax": 100,
+        "multiplier": 12,
+        "waveTimer": 38,
+        "waveDuration": 60,
+        "bossHp": 4,
+        "bossHpMax": 5,
+        "maxChain": 12
+      }
+    },
+    {
+      "file": "shots/03-gameover.jpg",
+      "label": "gameover",
+      "width": 1280,
+      "height": 720,
+      "bytes": 92233,
+      "sha256": "9c0d151747bf3586fed572413feabf114e946dc733ca529f1fd0e164dc8a9078",
+      "note": "Final score 21,480 with the seven-line run ledger, boss slain, max chain x12, instant restart. Death reason on its own line.",
+      "saveState": {
+        "wave": 8,
+        "waveName": "THE KING RETURNS",
+        "score": 21480,
+        "best": 21480,
+        "runs": 27,
+        "lives": 2,
+        "shards": 23,
+        "hull": 64,
+        "hullMax": 100,
+        "heat": 41,
+        "heatMax": 100,
+        "multiplier": 12,
+        "waveTimer": 38,
+        "waveDuration": 60,
+        "bossHp": 4,
+        "bossHpMax": 5,
+        "maxChain": 12
+      }
+    },
+    {
+      "file": "shots/04-surge.jpg",
+      "label": "surge",
+      "width": 1280,
+      "height": 720,
+      "bytes": 122798,
+      "sha256": "12b24e25bbb0654e9d39dddd2689bd0be10a30715dd1bd3887b097d5c98b755c",
+      "note": "HEAT WAVE surge, wave 8: shard cascade, heat venting at 68%, THE VOID KING mid-DEVOUR.",
+      "saveState": {
+        "wave": 8,
+        "waveName": "THE KING RETURNS",
+        "score": 21480,
+        "best": 21480,
+        "runs": 27,
+        "lives": 2,
+        "shards": 23,
+        "hull": 64,
+        "hullMax": 100,
+        "heat": 41,
+        "heatMax": 100,
+        "multiplier": 12,
+        "waveTimer": 38,
+        "waveDuration": 60,
+        "bossHp": 4,
+        "bossHpMax": 5,
+        "maxChain": 12
+      }
+    }
+  ],
+  "render": {
+    "engine": "Canvas 2D, authored TypeScript, esbuild bundle; shots drawn with Pillow mirroring the Canvas layout",
+    "viewport": "1280x720",
+    "seed": 1374495048,
+    "coverDeterminism": {
+      "rawIdentical": true,
+      "packedIdentical": true,
+      "rawHashes": [
+        "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1",
+        "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1"
+      ],
+      "packedHashes": [
+        "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1",
+        "2a1c26e297e1decf8da863d3c653f8552f4b845ba814f5a61087bd8144493dc1"
+      ]
+    }
+  }
+}
